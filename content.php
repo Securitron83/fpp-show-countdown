@@ -37,7 +37,6 @@ function scdSel($a, $b)
 }
 ?>
 <div id="scdPage" class="container-fluid">
-  <h2>Show Countdown</h2>
   <p class="text-body-secondary">
     Shows a countdown on a Pixel Overlay model while nothing is playing:
     <em>Next show starts at 6:00:00 PM</em> before a scheduled show, and <em>Next song in 0:42</em>
