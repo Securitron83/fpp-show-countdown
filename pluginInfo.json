@@ -1,0 +1,47 @@
+{
+	"repoName": "fpp-show-countdown",
+	"name": "Show Countdown",
+	"author": "Securitron83",
+	"description": "Shows 'Next show starts at 6:00:00 PM' or 'Next song in 0:42' on a Pixel Overlay model (matrix) while nothing is playing. Sequence data always takes precedence: the text clears whenever a sequence plays and a few seconds before the next song or show starts.",
+	"homeURL": "https://github.com/Securitron83/fpp-show-countdown",
+	"srcURL": "https://github.com/Securitron83/fpp-show-countdown.git",
+	"bugURL": "https://github.com/Securitron83/fpp-show-countdown/issues",
+	"allowUpdates": 1,
+	"releaseNotesStyle": "gitHistory",
+	"privacy": {
+		"summary": "Runs on your own network only. Reads this player's status and schedule and sends the countdown text to the FPP you pick (this one by default).",
+		"sends": [
+			{
+				"to": "http://the FPP player you choose for the overlay (this device by default)",
+				"what": "countdown text, colour, font and overlay on/off commands",
+				"why": "to draw the countdown on that player's overlay model",
+				"alwaysOn": false
+			}
+		],
+		"collects": [],
+		"sensors": [],
+		"remoteAccess": "none",
+		"systemChanges": [],
+		"closedCode": false,
+		"other": "A small background script runs while fppd runs and stops with it. Its status endpoint (/api/plugin/fpp-show-countdown/status) can be read by anyone who can reach FPP."
+	},
+	"versions": [
+		{
+			"minFPPVersion": "9.0",
+			"maxFPPVersion": "9.99",
+			"branch": "main",
+			"sha": ""
+		},
+		{
+			"minFPPVersion": "10.0",
+			"maxFPPVersion": "0",
+			"branch": "main",
+			"sha": ""
+		}
+	],
+	"dependencies": {
+		"packages": [
+			"python3"
+		]
+	}
+}
