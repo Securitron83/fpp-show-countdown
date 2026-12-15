@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 # fpp-show-countdown install script (safe to run more than once)
 : "${FPPDIR:=/opt/fpp}"
 . "${FPPDIR}/scripts/common"
