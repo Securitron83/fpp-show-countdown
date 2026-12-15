@@ -55,4 +55,4 @@ The page shows live what the plugin is doing ("show", "song", "dark" and why). T
 
 ## License
 
-MIT
+[GPL-3.0](LICENSE)
