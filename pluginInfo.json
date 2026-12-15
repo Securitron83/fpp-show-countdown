@@ -6,6 +6,7 @@
 	"homeURL": "https://github.com/Securitron83/fpp-show-countdown",
 	"srcURL": "https://github.com/Securitron83/fpp-show-countdown.git",
 	"bugURL": "https://github.com/Securitron83/fpp-show-countdown/issues",
+	"iconURL": "https://raw.githubusercontent.com/Securitron83/fpp-show-countdown/main/icon.png",
 	"allowUpdates": 1,
 	"releaseNotesStyle": "gitHistory",
 	"privacy": {
